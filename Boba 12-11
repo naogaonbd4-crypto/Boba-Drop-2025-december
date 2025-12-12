@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Knife Sharpeners</title>
+<meta name="viewport" content="width=device-width, initial -scale=1.0">
+<style>
+body {
+background-color: red;
+text-align:center;
+}
+p {
+color: white;
+text-align: center;
+font-size:20px;
+}
+h1 {
+color:yellow;
+font-family: Comic Sans MS;
+text-align:center;
+}
+img {
+border-style: dotted;
+text-align:center;
+}
+li {
+text-align:center;
+}
+
+</style>
+</head>
+<body>
+<h1>Knife Sharpeners</h1>
+<p>Exactly what the name says</p>
+<h1>This is a Knife Sharpener</h1>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTI51U0j6CKwQ0TjFU3lxr9D_SZoSgEsGVxow&s" width = 256/>
+<h2>Ever wondered about the history of Knife Sharpeners?</h2>
+<p>Well i dont care</p>
+<h1>Top Knife Sharpeners</h1>
+<ul>
+<li>Chef'sChoice Trizor</li>
+<li>XV</li>
+<li>Work Sharp Precision Adjust</li>
+</ul>
+</body>
+</html>
